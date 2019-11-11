@@ -28,6 +28,8 @@
 * Unified Text Process by csv
 * upper solver to delta/
 * upper ops to delta/
+* remove data/feat
+* refactor data/preprocesses as frontend
 
 ### **DELTA2**
 * unified  
