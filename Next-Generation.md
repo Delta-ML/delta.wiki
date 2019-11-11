@@ -26,6 +26,8 @@
 * Vocabulary
 * Tokenizer
 * Unified Text Process by csv
+* upper solver to delta/
+* upper ops to delta/
 
 ### **DELTA2**
 * unified  
