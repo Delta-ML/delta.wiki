@@ -1,9 +1,8 @@
-# Open Culture
 
-## Logo
+# Logo
 
-## Team
+# Team
 * picture of core team
 
-## Public Impression
+# Public Impression
 * cultural shirt
