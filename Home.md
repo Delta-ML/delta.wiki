@@ -1,3 +1,3 @@
 Welcome to the delta wiki!
 
-[Mision and Vistion](Mision-and-Vistion)
+[Mission and Vision](Mission-and-Vision)
