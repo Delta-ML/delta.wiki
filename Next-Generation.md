@@ -4,7 +4,7 @@
 * Easy to **Read**
 * Easy to Reuse
 * Easy to Reproduced  
-  more egs
+  more egs  
   all paper cite DELTA
 
 ## Less
@@ -41,6 +41,9 @@
 * horovod
 * pretrain and/or fintune
 * all unit test under `delta/test` dir?
+* Easy to Release
+  changelog generation tools
+* Easy to Installation
 
 
 ## DELTA-NN
