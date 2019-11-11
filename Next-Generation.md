@@ -30,6 +30,8 @@
 * upper ops to delta/
 * remove data/feat
 * refactor data/preprocesses as frontend
+* code cover
+* code quality
 
 ### **DELTA2**
 * unified  
