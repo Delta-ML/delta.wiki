@@ -65,3 +65,17 @@
 * decoder  
   wfst, greedy, beam search
 * profiler
+
+## Optimization
+* grappler
+```
+def GetOptimizedGraph():
+  mg = meta_graph.create_meta_graph_def(graph=ops.get_default_graph())
+  config = config_pb2.ConfigProto()
+  config.graph_options.rewrite_options.CopyFrom(
+      rewriter_config_pb2.RewriterConfig(
+          constant_folding=rewriter_config_pb2.RewriterConfig.OFF,
+          memory_optimization=rewriter_config_pb2.RewriterConfig.MANUAL))
+  return tf_optimizer.OptimizeGraph(config, mg)
+ ```
+* mlir or TVM
